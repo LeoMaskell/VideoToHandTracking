@@ -7,7 +7,7 @@ Small Python project that uses MediaPipe hand tracking and OpenCV to map hand mo
 - Captures live webcam input.
 - Detects one hand and tracks landmarks.
 - Measures thumb-tip to index-tip distance (landmarks 4 and 8).
-- Uses that distance to seek through `mushrooms.mp4`.
+- Uses that distance to seek through `mushrooms.mp4`. You can also edit the code in a very simple way to also track though `bomb.mp4`
 - Shows two windows:
   - `display`: webcam feed with drawn hand points
   - `vid`: video frame selected by hand distance
